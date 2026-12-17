@@ -147,10 +147,8 @@ grammar's `The record`), never in the short `intention`. Every voice obeys the o
   — where the three imported voice libraries come from (Ashmand's Ptolemy, Alan Leo, Proctor),
   plus canonical `astrology`-type grammars (western, jyotish, archetypal) available for later
   adoption. Consolidate, don't multiply: check there before inventing a shape.
-- **The sibling sky projects:** [nara](https://github.com/PlayfulProcess/nara) (the tropical
-  zodiac reframed honestly as the human-subjective sky — and home of the 0→1 founding course
-  this repo is itself an instance of) and its objective-sky twin
-  [kali-paradevi](https://github.com/PlayfulProcess/kali-paradevi).
+- **The sibling sky projects:** nara (the tropical zodiac reframed as the human-subjective sky)
+  and its objective-sky twin kali-paradevi. Both are parked and private for now (Dec 17 2026).
 - **The ladder you're on:** [Ways to Contribute](https://recursive.eco/play?id=368974ce-0718-4e9a-9351-bce7b2c053e4&pane=continuous)
   — Rungs 1–5 tend an existing commons; Rung 6 makes your own grammars; Rung 7 makes your own site.
 - **Go further — the live app:** grammars here can also open in [recursive.eco](https://recursive.eco)
