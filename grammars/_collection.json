@@ -388,7 +388,7 @@
       "default_preview": null,
       "nodes": 43,
       "cover_image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Science_of_casting_horoscopes,_from_Utriusque_Cosmi_Historia,_by_Robert_Fludd.png?width=800",
-      "blurb": "A canonical Western astrology grammar covering planets, signs, houses, and aspects with archetypal interpretations. A living document — contribute at github.com/PlayfulProcess/recursive.eco-schemas — …",
+      "blurb": "A canonical Western astrology grammar covering planets, signs, houses, and aspects with archetypal interpretations. A living document — contribute at github.com/PlayfulProcess/recursive-astrology — …",
       "path": "grammars/western-astrology-canonical/grammar.json",
       "provenance": "contemporary",
       "year_label": "Undated — contemporary community-authored synthesis in the psychological register, adopted as this channel's flagship interpretation set. Not a historical text."
