@@ -143,7 +143,7 @@ grammar's `The record`), never in the short `intention`. Every voice obeys the o
 
 - **The parent project:** [The Recursive Tarot](https://tarot.recursive.eco) — this repo's sibling,
   same creed, and the source of the grammar format and the theme.
-- **The schemas commons:** [recursive.eco-schemas](https://github.com/PlayfulProcess/recursive.eco-schemas)
+- **The grammar format:** [recursive.eco/docs/grammar-format.html](https://recursive.eco/docs/grammar-format.html)
   — where the three imported voice libraries come from (Ashmand's Ptolemy, Alan Leo, Proctor),
   plus canonical `astrology`-type grammars (western, jyotish, archetypal) available for later
   adoption. Consolidate, don't multiply: check there before inventing a shape.

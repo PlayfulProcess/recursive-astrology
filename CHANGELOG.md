@@ -1,5 +1,13 @@
 # Changelog — The Recursive Astrology
 
+## December 29, 2026 — Links to a repository that is now private
+
+- `recursive.eco-schemas` is private, so links to it opened a "not found" page. The three
+  public-domain voice libraries (Alan Leo, Proctor, Ptolemy) keep the credit without the link, and
+  Western Astrology — Canonical now invites contributions here, at `recursive-astrology`.
+- The README, the format page and the bibliography point to the spec at
+  https://recursive.eco/docs/grammar-format.html.
+
 ## October 10, 2026 — Grammar format v2: node all the way down
 
 - Every grammar.json now uses the v2 words of recursive.eco's format: `nodes` (was `items`),
