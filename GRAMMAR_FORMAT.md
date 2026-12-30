@@ -1,5 +1,5 @@
 > **Mirrored copy.** The canonical version lives in
-> [`recursive.eco-schemas/GRAMMAR_FORMAT.md`](https://github.com/PlayfulProcess/recursive.eco-schemas/blob/main/GRAMMAR_FORMAT.md).
+> [recursive.eco/docs/grammar-format.html](https://recursive.eco/docs/grammar-format.html).
 > If this copy and that one differ, the schemas repo wins — update this copy to match.
 
 # Grammar JSON — Canonical Format
